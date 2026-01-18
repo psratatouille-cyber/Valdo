@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cine Atmos – Filmes e Séries</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #111;
+  color: #fff;
+  padding-bottom: 100px;
+}
+
+/* HEADER */
+header {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+header h1 {
+  font-size: 2.5em;
+  font-weight: 700;
+  color: #25D366;
+}
+
+header p {
+  margin-top: 10px;
+  font-size: 1.1em;
+  color: #bbb;
+}
+
+/* BENEFÍCIOS */
+.benefits {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.benefits h2 {
+  color: #25D366;
+  margin-bottom: 20px;
+  font-size: 2em;
+  font-weight: 700;
+}
+
+.benefits p {
+  max-width: 650px;
+  margin: 12px auto;
+  line-height: 1.6;
+  font-size: 1.15em;
+  color: #ccc;
+}
+
+.highlight {
+  color: #25D366;
+  font-weight: bold;
+}
+
+.devices {
+  margin-top: 25px;
+  font-size: 1.1em;
+  font-weight: bold;
+  color: #25D366;
+}
+
+/* BBB */
+.bbb {
+  margin: 18px auto;
+  max-width: 650px;
+  padding: 14px;
+  border: 2px solid #25D366;
+  border-radius: 12px;
+  font-size: 1.15em;
+  font-weight: bold;
+  color: #25D366;
+}
+
+/* BOTÃO FIXO */
+.cta-fixed {
+  position: fixed;
+  bottom: 15px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 90%;
+  max-width: 420px;
+  z-index: 999;
+}
+
+.cta-fixed a {
+  display: block;
+  text-align: center;
+  background: #25D366;
+  color: #111;
+  padding: 18px;
+  border-radius: 16px;
+  font-size: 1.25em;
+  font-weight: bold;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.cta-fixed a:hover {
+  background: #1ebe5d;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  font-size: 0.9em;
+  color: #777;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Cine Atmos</h1>
+  <p>
+    Conteúdos atualizados e acesso simplificado<br>
+    em todos os dispositivos
+  </p>
+</header>
+
+<section class="benefits">
+  <h2>Filmes, Séries e Canais ao vivo</h2>
+
+  <p>
+    Mais de <span class="highlight">22.000 filmes</span>,
+    <span class="highlight">5.000 séries</span> e
+    <span class="highlight">2.000 canais ao vivo</span>,
+    <span class="highlight">todos sempre atualizados</span>.
+  </p>
+
+  <p>
+    <span class="highlight">Todas as séries e filmes atualizados</span>,
+    lançamentos e clássicos.
+  </p>
+
+  <div class="bbb">
+    🔥 BBB 2026 AO VIVO • TODAS AS CÂMERAS • 24H 🔥
+  </div>
+
+  <p>
+    <span class="highlight">Futebol ao vivo</span> ⚽
+    e jogos nacionais e internacionais.
+  </p>
+
+  <p>Suporte rápido e confiável para qualquer dúvida.</p>
+  <p>Experiência prática e segura.</p>
+
+  <p class="devices">
+    Acesse no ✔ iPhone • Smart TV • Roku • Android TV • TV Box • Celular
+  </p>
+</section>
+
+<!-- BOTÃO WHATSAPP -->
+<div class="cta-fixed">
+  <a id="whatsappBtn" href="#" target="_blank">
+    Falar comigo aqui!
+  </a>
+</div>
+
+<footer>
+  © 2025 Cine Atmos | Todos os direitos reservados
+</footer>
+
+<!-- SCRIPT WHATSAPP (1 NÚMERO + VALIDAÇÃO) -->
+<script>
+  const numeros = [
+    "5582988406117"
+  ];
+
+  const mensagem = "Opa! Quero solicitar o teste grátis assim que possível.";
+
+  let numeroEscolhido = localStorage.getItem("zap_fixo");
+
+  // Se o número salvo não existir mais, limpa
+  if (!numeros.includes(numeroEscolhido)) {
+    numeroEscolhido = null;
+  }
+
+  // Se não existir número salvo, escolhe um novo
+  if (!numeroEscolhido) {
+    numeroEscolhido = numeros[Math.floor(Math.random() * numeros.length)];
+    localStorage.setItem("zap_fixo", numeroEscolhido);
+  }
+
+  document.getElementById("whatsappBtn").href =
+    `https://wa.me/${numeroEscolhido}?text=${encodeURIComponent(mensagem)}`;
+</script>
+
+</body>
+</html>
